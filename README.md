@@ -6,6 +6,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Software+Solutions;Python+%7C+Machine+Learning+%7C+Data+Science;Exploring+Deep+Learning+and+AI+Research" alt="Typing introduction" />
 
 <p>
+  <a href="https://saqlainsaqlain625.github.io/saqlain-mushtaq-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-0771D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" />
+  </a>
   <a href="https://github.com/saqlainsaqlain625">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -27,6 +30,7 @@ I am a **BS Software Engineering Graduate (2026)** from the **University of Azad
 
 With a strong foundation in core software engineering, I am passionate about applying **Python, Machine Learning, Deep Learning, Computer Vision, and AI research** to solve real-world problems. I have hands-on experience building applied machine learning pipelines (feature engineering, cross-validation, gradient boosted models) and integrating AI models into user-facing software applications.
 
+- 🌐 **Portfolio:** [saqlainsaqlain625.github.io/saqlain-mushtaq-portfolio](https://saqlainsaqlain625.github.io/saqlain-mushtaq-portfolio/)
 - 🎓 **Education:** BS Software Engineering (2026), University of Azad Jammu & Kashmir
 - 🤖 **AI/ML Focus:** Machine Learning, Deep Learning, Computer Vision & Applied AI (Foundational & actively expanding)
 - 🐍 **Primary Language:** Python (Data Analysis, Modeling, Automation, Web Scraping)
@@ -151,6 +155,9 @@ A complete web scraping and exploratory data analysis project extracting quotes 
 I'm interested in collaborating on applied machine learning, computer vision, and intelligent software engineering projects.
 
 <p align="center">
+  <a href="https://saqlainsaqlain625.github.io/saqlain-mushtaq-portfolio/">
+    <img src="https://img.shields.io/badge/View_Portfolio-0771D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/saqlain-mushtaq696/">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
