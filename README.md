@@ -2,8 +2,8 @@
 
 # Hi 👋, I'm Saqlain Mushtaq
 
-### Software Engineer | Aspiring AI/ML Engineer
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Software+Solutions;Python+%7C+Machine+Learning+%7C+Data+Science;Exploring+Deep+Learning+and+AI+Research" alt="Typing introduction" />
+### Software Engineer | AI/ML & Agentic AI Engineer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=680&lines=Building+Intelligent+Software+%26+Agentic+AI+Systems;Python+%7C+Machine+Learning+%7C+RAG+%7C+n8n+Workflows;Exploring+Deep+Learning+and+Applied+AI+Engineering" alt="Typing introduction" />
 
 <p>
   <a href="https://saqlainsaqlain625.github.io/saqlain-mushtaq-portfolio/">
@@ -26,54 +26,76 @@
 
 ## 👨‍💻 About Me
 
-I am a **BS Software Engineering Graduate (2026)** from the **University of Azad Jammu & Kashmir, Pakistan**, and an **aspiring AI/ML Engineer**. 
+I am a **BS Software Engineering Graduate (2026)** from the **University of Azad Jammu & Kashmir, Pakistan**, focusing on **AI/ML Engineering and Agentic AI Systems**.
 
-With a strong foundation in core software engineering, I am passionate about applying **Python, Machine Learning, Deep Learning, Computer Vision, and AI research** to solve real-world problems. I have hands-on experience building applied machine learning pipelines (feature engineering, cross-validation, gradient boosted models) and integrating AI models into user-facing software applications.
+With a strong foundation in core software engineering, I build applied machine learning pipelines, deep learning models, and end-to-end **Retrieval-Augmented Generation (RAG) & multi-tool AI agents** integrated into full-stack web and mobile applications.
 
 - 🌐 **Portfolio:** [saqlainsaqlain625.github.io/saqlain-mushtaq-portfolio](https://saqlainsaqlain625.github.io/saqlain-mushtaq-portfolio/)
 - 🎓 **Education:** BS Software Engineering (2026), University of Azad Jammu & Kashmir
-- 🤖 **AI/ML Focus:** Machine Learning, Deep Learning, Computer Vision & Applied AI (Foundational & actively expanding)
-- 🐍 **Primary Language:** Python (Data Analysis, Modeling, Automation, Web Scraping)
-- 📱 **Software Engineering:** Mobile Development (Flutter, Dart, Firebase), Modular Architecture, API Integration
-- 🔭 **Featured Projects:** Intario AI, CIBMTR Survival Prediction, and Web Scraping pipelines
-- 🎯 **Career Interests:** AI/ML Engineering, Applied Machine Learning & Intelligent Systems
+- 🤖 **AI & Agentic Focus:** Agentic AI Workflows (n8n), RAG Pipelines, Machine Learning, Deep Learning & Computer Vision
+- 🐍 **Primary Stack:** Python, PyTorch, Scikit-Learn, n8n, React, TypeScript & REST APIs
+- 📱 **Software Engineering:** Mobile Development (Flutter, Dart, Firebase), Modular Architecture, Webhook & API Integration
+- 🔭 **Featured Projects:** IronPulse Fitness Gym AI Agent, Intario AI, CIBMTR Survival Prediction & Python Web Scraping
+- 🎯 **Career Interests:** AI/ML Engineering, Agentic AI Automation & Intelligent Systems
 - 📫 **Reach Me:** saqlain.mushtaqbalti@gmail.com
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🤖 AI, Machine Learning & Data Science (Foundational)
+### ⚡ Agentic AI, RAG & Workflow Automation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,nodejs,postman&perline=10" alt="Agentic AI and Web Integrations" />
+</p>
+
+**Core Capabilities:** n8n Workflow Orchestration · Multi-Tool AI Agents · Retrieval-Augmented Generation (RAG) · Document Loaders & Vector Stores · Semantic Search · REST Webhooks · Tool Calling · Tavily Web Search API · Google Sheets & Gmail API Automation
+
+### 🤖 AI, Machine Learning & Deep Learning
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow&perline=10" alt="AI and Machine Learning Tools" />
 </p>
 
-**Libraries & Concepts:** Pandas · NumPy · Matplotlib · Scikit-Learn · XGBoost · LightGBM · Neural Networks (Foundations) · Feature Engineering · Cross-Validation · Model Evaluation
+**Libraries & Concepts:** PyTorch · Convolutional Neural Networks (CNNs) · Pandas · NumPy · Matplotlib · Scikit-Learn · XGBoost · LightGBM · Feature Engineering · Cross-Validation · Model Evaluation
 
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,dart,cpp,c,java,mysql,js&perline=10" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,dart,cpp,c,java,mysql&perline=10" alt="Programming Languages" />
 </p>
 
-### 📱 Software & Mobile Development
+### 📱 Software, Web & Mobile Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,firebase,html,css,bootstrap&perline=10" alt="Software and Mobile Development" />
+  <img src="https://skillicons.dev/icons?i=flutter,firebase,react,html,css,bootstrap&perline=10" alt="Software and Mobile Development" />
 </p>
 
-**Engineering Practices:** REST API Integration · State Management (Riverpod) · Modular Architecture · Clean Code
+**Engineering Practices:** REST API Integration · State Management (Riverpod) · Modular Architecture · Clean Code · GitHub Actions CI/CD
 
 ### 🗄️ Developer Tools & Environments
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,figma&perline=10" alt="Developer Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,mysql,figma&perline=10" alt="Developer Tools" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🏋️ IronPulse Fitness Gym AI Agent — Agentic AI & RAG Assistant
+
+**Tech Stack:** `n8n` `RAG` `Agentic AI` `React` `TypeScript` `Tailwind CSS` `Tavily API` `Google Sheets`
+
+An end-to-end full-stack agentic AI gym assistant featuring a responsive React & TypeScript chat interface connected via REST webhooks to an n8n multi-tool AI agent.
+
+**Key Highlights:**
+- **RAG Knowledge Base:** Answers gym policies, schedules, and membership questions from unstructured documents
+- **Live Member & Booking Tools:** Performs real-time member status lookups and automates free-trial bookings in Google Sheets
+- **Automated Follow-Ups & Web Search:** Sends booking confirmation emails via Gmail and retrieves live fitness/nutrition guidance via Tavily Search API
+- **Production Deployment:** Hosted as a static Vite SPA on GitHub Pages with graceful offline/standby webhook handling
+
+**🌐 [Live Demo](https://saqlainsaqlain625.github.io/ironpulse-fitness-guide/) · 🔗 [Explore IronPulse on GitHub](https://github.com/saqlainsaqlain625/ironpulse-fitness-guide)**
 
 ### 🏠 Intario AI — AI-Powered Interior Designing App
 
@@ -152,7 +174,7 @@ A complete web scraping and exploratory data analysis project extracting quotes 
 
 ## 🤝 Let's Connect
 
-I'm interested in collaborating on applied machine learning, computer vision, and intelligent software engineering projects.
+I'm interested in collaborating on **AI/ML engineering, Agentic AI workflows, RAG systems, and intelligent software applications**.
 
 <p align="center">
   <a href="https://saqlainsaqlain625.github.io/saqlain-mushtaq-portfolio/">
